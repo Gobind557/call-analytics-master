@@ -1,4 +1,4 @@
-# Walnut - Transaction Webhook Service & Call Analytics Dashboard
+Webhook Service &  Analytics Dashboard
 
 A full-stack application consisting of:
 - **Backend**: High-performance webhook service for processing payment transactions
